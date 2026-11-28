@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Калькулятор</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="calc">
+    <input type="text" id="display" value="0" readonly>
+
+    <div class="keys">
+      <button class="ac span-2" onclick="clearDisplay()">AC</button>
+      <button class="op" onclick="add('/')">/</button>
+      <button class="op" onclick="add('*')">x</button>
+
+      <button onclick="add('7')">7</button>
+      <button onclick="add('8')">8</button>
+      <button onclick="add('9')">9</button>
+      <button class="op" onclick="add('-')">-</button>
+
+      <button onclick="add('4')">4</button>
+      <button onclick="add('5')">5</button>
+      <button onclick="add('6')">6</button>
+      <button class="op" onclick="add('+')">+</button>
+
+      <button onclick="add('1')">1</button>
+      <button onclick="add('2')">2</button>
+      <button onclick="add('3')">3</button>
+      <button class="eq row-2" onclick="calc()">=</button>
+
+      <button class="span-2" onclick="add('0')">0</button>
+      <button onclick="add('.')">.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
